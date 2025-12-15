@@ -1,5 +1,5 @@
 <html>
 i<body>
-<h2><%= "WELCOME TO IRCTS WEBSITE " %></h2>
+<h2><%= "WELCOME TO IRCtC WEBSITE IN MAVEN PROJECT " %></h2>
 </body>
 </html>
